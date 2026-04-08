@@ -165,7 +165,7 @@ const VideoThumbnailGallery = () => {
 };
 
   return (
-    <div className="max-w-6xl bg-neutral p-4 rounded-md mx-auto py-4 text-text">
+    <div className="max-w-7xl bg-neutral p-4 rounded-md mx-auto px-4 sm:px-6 lg:px-8 py-4 text-text">
       <ToastContainer />
       <h1 className="text-3xl font-bold text-center mb-6">
         🎞️ Video Frame Thumbnail Generator

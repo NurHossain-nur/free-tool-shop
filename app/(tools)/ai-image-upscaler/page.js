@@ -121,7 +121,7 @@ export default function ImageResizerPage() {
         }}
       />
 
-      <main className="max-w-6xl mx-auto p-4">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 p-4">
         <h1 className="text-3xl font-bold mb-6 text-center text-primary">
           Image Resizer Tool
         </h1>

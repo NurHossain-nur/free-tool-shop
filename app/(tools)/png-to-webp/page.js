@@ -47,7 +47,7 @@ export const metadata = {
 export default function PngToWebpPage() {
   return (
     <div id="top" className="w-full bg-base-100 text-neutral">
-      <div className="max-w-6xl mx-auto p-4  text-neutral">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 p-4  text-neutral">
         <Script
           id="faq-schema"
           type="application/ld+json"

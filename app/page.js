@@ -1,14 +1,10 @@
-// app/page.tsx (or app/page.jsx)
 import Link from "next/link";
 import { tools } from "@/config/tools";
-import Head from "next/head";
 
 export const metadata = {
   title: "FreeToolShop | All-in-One Free Online Tools",
   description:
     "FreeToolShop offers fast, secure, and free online tools including file converters, image compressors, calculators, and more to simplify your everyday digital tasks.",
-
-    
   keywords:
     "free online tools, file converter, image compressor, JPG to PNG, PNG to JPG, online calculator, compress PDF, compress image, FreeToolShop",
   authors: [{ name: "FreeToolShop" }],
@@ -40,134 +36,175 @@ export const metadata = {
   },
 };
 
+// Map out display names and emojis for categories
+const categoryTitles = {
+  creator: "🎬 Content Creator Tools",
+  convert: "🔄 Convert Tools",
+  compress: "📦 Compress Tools",
+  utility: "🧰 Utilities & Calculators",
+  developer: "💻 Developer Tools",
+  text: "📝 Text & Content",
+  data: "📊 Data Conversion",
+  image: "🎨 Image & Media",
+};
+
 export default function Home() {
+  // 1. Group tools by their category dynamically
+  const groupedTools = tools.reduce((acc, tool) => {
+    const category = tool.category || "utility";
+    if (!acc[category]) acc[category] = [];
+    acc[category].push(tool);
+    return acc;
+  }, {});
+
+  // 2. Define your "Best/Popular" tools to show at the very top for maximum CTR
+  const popularSlugs = [
+    "video-frame-to-image", 
+    "qr-code-generator", 
+    "image-to-pdf", 
+    "jpg-to-png"
+  ];
+  const popularTools = tools.filter(tool => popularSlugs.includes(tool.slug));
+
+  // 3. Top 10 tools for the blog section
+  const topBlogTools = tools.slice(0, 10);
+
   return (
-    <main className="min-h-screen font-sans bg-[--background] text-[--foreground]">
-      <div className="max-w-6xl mx-auto px-4 py-12">
+    <main className="min-h-screen font-sans bg-background text-foreground">
+      {/* JSON-LD Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: "FreeToolShop",
+            url: "https://www.freetoolshop.com",
+            potentialAction: {
+              "@type": "SearchAction",
+              target: "https://www.freetoolshop.com/search?q={search_term_string}",
+              "query-input": "required name=search_term_string",
+            },
+          }),
+        }}
+      />
 
-        {/* JSON-LD Structured Data */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebSite",
-              name: "FreeToolShop",
-              url: "https://www.freetoolshop.com",
-              potentialAction: {
-                "@type": "SearchAction",
-                target:
-                  "https://www.freetoolshop.com/search?q={search_term_string}",
-                "query-input": "required name=search_term_string",
-              },
-            }),
-          }}
-        />
-
-        {/* Hero Section */}
-        <section className="text-center mb-20">
-          <h1 className="text-5xl font-bold text-[--foreground] mb-5 leading-tight">
-            All-in-One Online Tools ⚙️
+      {/* Premium Hero Section */}
+      <section className="bg-gradient-to-b from-base-200 to-background pt-20 pb-16 px-4 border-b border-gray-100">
+        <div className="max-w-4xl mx-auto text-center">
+          <h1 className="text-4xl md:text-6xl font-extrabold text-foreground mb-6 tracking-tight leading-tight">
+            The Ultimate Workspace for <br className="hidden md:block"/>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">
+              Free Online Tools
+            </span>
           </h1>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            FreeToolShop brings you a collection of essential online utilities — from image converters to document compressors, everyday calculators, and more.
-            <span className="text-[--color-primary] font-semibold"> 100% Free, Safe, and Instant.</span>
+          <p className="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+            Fast, secure, and 100% client-side utilities. Convert, edit, and create without your files ever leaving your browser.
           </p>
-        </section>
+        </div>
+      </section>
 
-        {/* Tool Categories */}
-        {[
-          { title: "🔄 Convert", category: "convert" },
-          { title: "📦 Compress", category: "compress" },
-          { title: "🧰 Tools", category: "utility" },
-        ].map(({ title, category }) => (
-          <section className="mb-16" key={category}>
-            <h2 className="text-2xl font-bold mb-6 text-[--foreground]">{title}</h2>
-            <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-              {tools
-                .filter((t) => t.category === category)
-                .map((tool) => (
-                  <Link
-                    href={`/${tool.slug}`}
-                    key={tool.slug}
-                    aria-label={`Open ${tool.title}`}
-                  >
-                    <div className="glow-border p-5 bg-white rounded-xl h-full shadow transition-all hover:shadow-[0_0_20px_var(--glow-color)] hover:scale-[1.02]">
-                      <div className="text-4xl mb-3">{tool.icon}</div>
-                      <h3 className="text-lg font-semibold text-[--color-primary] mb-1">
-                        {tool.title}
-                      </h3>
-                      <p className="text-sm text-gray-600">{tool.description}</p>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        {/* 🔥 Most Popular Tools Section - Guarantees High CTR */}
+        {/* 🔥 Most Popular Tools Section - Guarantees High CTR */}
+        {popularTools.length > 0 && (
+          <section className="mb-20">
+            <div className="flex items-center gap-3 mb-8">
+              <span className="text-3xl">🔥</span>
+              <h2 className="text-2xl md:text-3xl font-bold text-foreground">
+                Trending Tools
+              </h2>
+            </div>
+            <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+              {popularTools.map((tool) => (
+                <Link href={`/${tool.slug}`} key={`pop-${tool.slug}`} aria-label={`Open ${tool.title}`}>
+                  {/* Changed border and added your custom glow-border class for consistency */}
+                  <div className="relative p-6 bg-white rounded-2xl h-full shadow-sm glow-border border-primary transition-all hover:-translate-y-1 hover:shadow-lg group">
+
+                    {/* Changed background to bg-accent */}
+                    <div className="absolute -top-3 -right-3 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full shadow-md z-10">
+                      Popular
                     </div>
-                  </Link>
-                ))}
+
+                    <div className="text-4xl mb-4 transform group-hover:scale-110 transition-transform origin-left">
+                      {tool.icon}
+                    </div>
+
+                    {/* Changed text colors to text-foreground and group-hover:text-primary */}
+                    <h3 className="text-lg font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                      {tool.title}
+                    </h3>
+
+                    <p className="text-sm text-gray-500 line-clamp-2">{tool.description}</p>
+                  </div>
+                </Link>
+              ))}
             </div>
           </section>
-        ))}
+        )}
+
+        {/* 🚀 ALL CATEGORIES */}
+        <div className="space-y-20">
+          {Object.keys(groupedTools).map((categoryKey) => {
+            const displayTitle = categoryTitles[categoryKey] || `✨ ${categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1)} Tools`;
+
+            return (
+              <section key={categoryKey} className="scroll-mt-24">
+                <h2 className="text-2xl font-bold mb-8 text-foreground border-b border-gray-200 pb-2">
+                  {displayTitle}
+                </h2>
+                <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+                  {groupedTools[categoryKey].map((tool) => (
+                    <Link href={`/${tool.slug}`} key={tool.slug} aria-label={`Open ${tool.title}`}>
+                      <div className="glow-border p-5 bg-white rounded-xl h-full shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1 group">
+                        <div className="flex items-start gap-4">
+                          <div className="text-3xl bg-gray-50 p-2 rounded-lg group-hover:bg-blue-50 transition-colors">
+                            {tool.icon}
+                          </div>
+                          <div>
+                            {/* Notice it is now just text-primary instead of text-[--color-primary] */}
+                            <h3 className="font-semibold text-foreground mb-1 leading-tight group-hover:text-primary">
+                              {tool.title}
+                            </h3>
+                            <p className="text-xs text-gray-500 line-clamp-2 leading-relaxed">
+                              {tool.description}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            );
+          })}
+        </div>
 
         {/* Blog Section */}
-        <section className="mt-24">
-          <h2 className="text-2xl font-bold mb-8 text-center text-[--foreground]">
-            📚 Latest Blog - Boost Your Productivity!
-          </h2>
-          <div className="bg-[--color-base-100] rounded-xl border border-[--color-neutral] shadow p-6 md:p-8 max-w-6xl mx-auto">
-            <h3 className="text-xl font-semibold mb-4 text-[--color-primary]">
-              🛠️ Top 10 Free Online Tools You Should Be Using in 2025
-            </h3>
-            <p className="text-[--foreground] mb-5 leading-relaxed">
-              In today&apos;s fast-paced digital life, online tools are essential. From converting images to compressing files, these tools help you save time and boost productivity.
+        <section className="mt-32 mb-12">
+          <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl border border-gray-200 p-8 md:p-12 text-center max-w-4xl mx-auto shadow-sm">
+            <span className="text-4xl mb-4 block">📚</span>
+            <h2 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">
+              Boost Your Productivity Today
+            </h2>
+            <p className="text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+              In today&apos;s fast-paced digital life, efficiency is everything. Bookmark our top utilities to speed up your daily workflow directly from your browser.
             </p>
-            <ul className="list-disc pl-6 text-gray-700 space-y-2 mb-5">
-              {[
-                ["jpg-to-png", "JPG to PNG Converter"],
-                ["image-compressor", "Image Compressor"],
-                ["pdf-to-word", "PDF to Word"],
-                ["text-case", "Text Case Tool"],
-                ["word-counter", "Word Counter"],
-                ["base64-converter", "Base64 Converter"],
-                ["html-minifier", "HTML Minifier"],
-                ["qr-generator", "QR Generator"],
-                ["png-to-jpg", "PNG to JPG"],
-                ["password-generator", "Password Generator"],
-              ].map(([slug, name]) => (
-                <li key={slug}>
-                  <strong>
-                    <Link href={`/${slug}`} className="text-[--color-accent] hover:underline">
-                      {name}:
-                    </Link>
-                  </strong>{" "}
-                  {getToolDescription(name)}
-                </li>
+            
+            <div className="flex flex-wrap justify-center gap-3">
+              {topBlogTools.map((tool) => (
+                <Link href={`/${tool.slug}`} key={`blog-${tool.slug}`}>
+                  <span className="inline-block px-4 py-2 bg-white text-sm font-medium text-gray-700 border border-gray-200 rounded-full hover:border-[--color-primary] hover:text-[--color-primary] transition-colors shadow-sm">
+                    {tool.title}
+                  </span>
+                </Link>
               ))}
-            </ul>
-            <p className="text-[--foreground]">
-              🚀 Bookmark{" "}
-              <Link href="/" className="text-[--color-accent] underline hover:opacity-90">
-                FreeToolShop.com
-              </Link>{" "}
-              to access all these tools — free, fast, and secure. No signup required.
-            </p>
+            </div>
           </div>
         </section>
+
       </div>
     </main>
   );
-}
-
-
-// Helper function for descriptions
-function getToolDescription(name) {
-  const map = {
-    "JPG to PNG Converter": "High-quality image conversion with transparency.",
-    "Image Compressor": "Reduce file size without losing quality.",
-    "PDF to Word": "Convert PDFs into editable Word documents.",
-    "Text Case Tool": "Easily switch between uppercase, lowercase, and more.",
-    "Word Counter": "Get instant word/character count with reading time.",
-    "Base64 Converter": "Encode/decode images for web development.",
-    "HTML Minifier": "Clean or compress your HTML code.",
-    "QR Generator": "Create custom QR codes easily.",
-    "PNG to JPG": "Quick image format conversion with quality control.",
-    "Password Generator": "Create strong and random passwords instantly.",
-  };
-  return map[name] || "";
 }

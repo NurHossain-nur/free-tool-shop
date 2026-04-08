@@ -79,7 +79,7 @@ const ThumbnailDownloader = () => {
   };
 
   return (
-    <div className="max-w-6xl bg-neutral p-4 rounded-md  mx-auto text-text">
+    <div className="max-w-7xl bg-neutral p-4 rounded-md  mx-auto px-4 sm:px-6 lg:px-8 text-text">
       <ToastContainer />
       <h1 className="text-3xl font-bold text-center mb-6">
         🎬 YouTube Thumbnail Downloader (PNG)

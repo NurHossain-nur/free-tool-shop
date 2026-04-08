@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import NavbarShell from "@/components/NavbarShell";
+// import NavbarShell from "@/components/NavbarShell";
+import ClientNavbar from "@/components/ClientNavbar";
 import Footer from "@/components/Footer";
 
 // ✅ Added this for Google Analytics
@@ -49,7 +50,8 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-gray-50 text-gray-800`}
       >
-        <NavbarShell></NavbarShell>
+        {/* <NavbarShell></NavbarShell> */}
+        <ClientNavbar></ClientNavbar>
         
         {children}
 

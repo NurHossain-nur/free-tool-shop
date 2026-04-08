@@ -135,7 +135,7 @@ export default function WatermarkEditorPage() {
         }}
       />
 
-      <div className="max-w-6xl mx-auto p-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 p-4">
         <header className="mb-6 space-y-4 text-primary">
           <h1 className="text-3xl font-bold text-center">Watermark Editor</h1>
           <p className="text-justify max-w-6xl mx-auto text-base mt-2 text-gray-700">

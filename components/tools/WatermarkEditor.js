@@ -532,7 +532,7 @@ useEffect(() => {
   }, [customLogoPosition]);
 
   return (
-    <div className="max-w-6xl bg-neutral p-4 rounded-md  mx-auto text-text flex flex-col items-center">
+    <div className="max-w-7xl bg-neutral p-4 rounded-md  mx-auto px-4 sm:px-6 lg:px-8 text-text flex flex-col items-center">
       <h2 className="text-2xl font-bold mb-4">Watermark Editor</h2>
 
       {/* Upload Section */}
