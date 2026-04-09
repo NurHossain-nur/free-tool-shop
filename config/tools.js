@@ -93,13 +93,13 @@ export const tools = [
   // -----------------------------------------
   // EXTENDING IMAGE & MEDIA (High Ad Revenue)
   // -----------------------------------------
-  // {
-  //   title: "SVG to PNG Converter",
-  //   slug: "svg-to-png",
-  //   description: "Convert scalable vector graphics (SVG) to standard PNG format.",
-  //   icon: "📐",
-  //   category: "convert",
-  // },
+  {
+    title: "SVG to PNG Converter",
+    slug: "svg-to-png",
+    description: "Convert scalable vector graphics (SVG) to standard PNG format.",
+    icon: "📐",
+    category: "convert",
+  },
   // {
   //   title: "WEBP to PNG Converter",
   //   slug: "webp-to-png",
@@ -181,13 +181,13 @@ export const tools = [
   //   icon: "💯",
   //   category: "utility",
   // },
-  // {
-  //   title: "Margin Calculator",
-  //   slug: "margin-calculator",
-  //   description: "Calculate gross margin, profit, and markup for products.",
-  //   icon: "💰",
-  //   category: "utility",
-  // },
+  {
+    title: "Margin Calculator",
+    slug: "margin-calculator",
+    description: "Calculate gross margin, profit, and markup for products.",
+    icon: "💰",
+    category: "utility",
+  },
   // {
   //   title: "Discount Calculator",
   //   slug: "discount-calculator",
@@ -250,13 +250,13 @@ export const tools = [
   // -----------------------------------------
   // DEVELOPER TOOLS (Massive Tier-1 Traffic)
   // -----------------------------------------
-  // {
-  //   title: "JSON Formatter & Validator",
-  //   slug: "json-formatter",
-  //   description: "Format, beautify, and validate your messy JSON code instantly online.",
-  //   icon: "💻",
-  //   category: "developer",
-  // },
+  {
+    title: "JSON Formatter & Validator",
+    slug: "json-formatter",
+    description: "Format, beautify, and validate your messy JSON code instantly online.",
+    icon: "💻",
+    category: "developer",
+  },
   // {
   //   title: "JSON Minifier",
   //   slug: "json-minifier",
@@ -415,13 +415,13 @@ export const tools = [
   //   icon: "🔎",
   //   category: "text",
   // },
-  // {
-  //   title: "Strong Password Generator",
-  //   slug: "password-generator",
-  //   description: "Create highly secure, random passwords with custom parameters.",
-  //   icon: "🔒",
-  //   category: "text",
-  // },
+  {
+    title: "Strong Password Generator",
+    slug: "password-generator",
+    description: "Create highly secure, random passwords with custom parameters.",
+    icon: "🔒",
+    category: "text",
+  },
   // {
   //   title: "ASCII Art Generator",
   //   slug: "ascii-art-generator",
@@ -433,13 +433,13 @@ export const tools = [
   // -----------------------------------------
   // DATA CONVERSION (Office Workers & Analysts)
   // -----------------------------------------
-  // {
-  //   title: "CSV to JSON Converter",
-  //   slug: "csv-to-json",
-  //   description: "Convert spreadsheet CSV data into raw JSON arrays instantly.",
-  //   icon: "🔄",
-  //   category: "data",
-  // },
+  {
+    title: "CSV to JSON Converter",
+    slug: "csv-to-json",
+    description: "Convert spreadsheet CSV data into raw JSON arrays instantly.",
+    icon: "🔄",
+    category: "data",
+  },
   // {
   //   title: "JSON to CSV Converter",
   //   slug: "json-to-csv",
@@ -510,13 +510,13 @@ export const tools = [
   // -----------------------------------------
   // SOCIAL MEDIA & VIDEO (High Tier-1 Demand)
   // -----------------------------------------
-  // {
-  //   title: "TikTok & Reels Safe Zone Checker",
-  //   slug: "social-media-safe-zone",
-  //   description: "Upload your video or image to see if your text will be blocked by TikTok, IG Reels, or YouTube Shorts UI overlays.",
-  //   icon: "📱",
-  //   category: "creator",
-  // },
+  {
+    title: "TikTok & Reels Safe Zone Checker",
+    slug: "social-media-safe-zone-checker",
+    description: "Upload your video or image to see if your text will be blocked by TikTok, IG Reels, or YouTube Shorts UI overlays.",
+    icon: "📱",
+    category: "creator",
+  },
   // {
   //   title: "YouTube Timestamp / Chapter Generator",
   //   slug: "youtube-timestamp-generator",
@@ -524,13 +524,13 @@ export const tools = [
   //   icon: "⏱️",
   //   category: "creator",
   // },
-  // {
-  //   title: "Twitch Emote Resizer",
-  //   slug: "twitch-emote-resizer",
-  //   description: "Upload one image and automatically generate the exact 28x28, 56x56, and 112x112 sizes required by Twitch.",
-  //   icon: "👾",
-  //   category: "creator",
-  // },
+  {
+    title: "Twitch Emote Resizer",
+    slug: "twitch-emote-resizer",
+    description: "Upload one image and automatically generate the exact 28x28, 56x56, and 112x112 sizes required by Twitch.",
+    icon: "👾",
+    category: "creator",
+  },
   // {
   //   title: "Storyboard Grid Maker",
   //   slug: "storyboard-maker",
@@ -542,13 +542,13 @@ export const tools = [
   // -----------------------------------------
   // SUBTITLE & AUDIO UTILITIES (Video Editors)
   // -----------------------------------------
-  // {
-  //   title: "SRT to VTT Converter",
-  //   slug: "srt-to-vtt",
-  //   description: "Convert SubRip (.srt) subtitle files to WebVTT (.vtt) format for HTML5 video players instantly.",
-  //   icon: "💬",
-  //   category: "creator",
-  // },
+  {
+    title: "SRT to VTT Converter",
+    slug: "srt-to-vtt",
+    description: "Convert SubRip (.srt) subtitle files to WebVTT (.vtt) format for HTML5 video players instantly.",
+    icon: "💬",
+    category: "creator",
+  },
   // {
   //   title: "VTT to SRT Converter",
   //   slug: "vtt-to-srt",
@@ -581,20 +581,20 @@ export const tools = [
   //   icon: "🕹️",
   //   category: "creator",
   // },
-  // {
-  //   title: "HEIC to JPG Converter",
-  //   slug: "heic-to-jpg",
-  //   description: "Convert Apple iPhone HEIC photos into standard JPGs directly in your browser without uploading to a server.",
-  //   icon: "🍏",
-  //   category: "convert",
-  // },
-  // {
-  //   title: "EXIF Metadata Viewer",
-  //   slug: "exif-viewer",
-  //   description: "Upload a photo to view hidden camera data, location, and exposure settings, or strip it for privacy.",
-  //   icon: "📸",
-  //   category: "utility",
-  // },
+  {
+    title: "HEIC to JPG Converter",
+    slug: "heic-to-jpg",
+    description: "Convert Apple iPhone HEIC photos into standard JPGs directly in your browser without uploading to a server.",
+    icon: "🍏",
+    category: "convert",
+  },
+  {
+    title: "EXIF Metadata Viewer",
+    slug: "exif-viewer",
+    description: "Upload a photo to view hidden camera data, location, and exposure settings, or strip it for privacy.",
+    icon: "📸",
+    category: "utility",
+  },
   // {
   //   title: "Image Splitter / Grid Maker",
   //   slug: "image-splitter",
