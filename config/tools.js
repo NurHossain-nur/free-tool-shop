@@ -74,13 +74,13 @@ export const tools = [
   // },
 
   // Compress Tools
-  // {
-  //   title: "Image Compressor",
-  //   slug: "image-compressor",
-  //   description: "Reduce image file size without losing quality.",
-  //   icon: "📷",
-  //   category: "compress",
-  // },
+  {
+    title: "Image Compressor",
+    slug: "image-compressor",
+    description: "Reduce image file size without losing quality.",
+    icon: "📷",
+    category: "compress",
+  },
   // {
   //   title: "PDF Compressor",
   //   slug: "pdf-compressor",
@@ -114,13 +114,13 @@ export const tools = [
   //   icon: "🌐",
   //   category: "convert",
   // },
-  // {
-  //   title: "Color Palette Extractor",
-  //   slug: "color-palette-extractor",
-  //   description: "Upload an image and instantly extract its core color palette into HEX codes.",
-  //   icon: "🎨",
-  //   category: "image",
-  // },
+  {
+    title: "Color Palette Extractor",
+    slug: "color-palette-extractor",
+    description: "Upload an image and instantly extract its core color palette into HEX codes.",
+    icon: "🎨",
+    category: "image",
+  },
   // {
   //   title: "Image Cropper",
   //   slug: "image-cropper",
@@ -131,7 +131,7 @@ export const tools = [
 
 
 
-  // Utility Tools
+  // Utility Tools 
   {
     "title": "Watermark Editor",
     "slug": "watermark-editor",
@@ -174,13 +174,48 @@ export const tools = [
   // -----------------------------------------
   // MATH, FINANCE & UTILITY (Everyday High Search Volume)
   // -----------------------------------------
-  // {
-  //   title: "Percentage Calculator",
-  //   slug: "percentage-calculator",
-  //   description: "Easily calculate percentages, increases, and decreases.",
-  //   icon: "💯",
-  //   category: "utility",
-  // },
+  {
+    title: "US Self-Employment Tax Calculator 2026",
+    slug: "us-freelance-tax-calculator",
+    description: "Estimate your 1099 taxes, Social Security, and Medicare contributions.",
+    icon: "🏦",
+    category: "utility"
+  },
+  {
+    title: "UK VAT Calculator (20% & 5%)",
+    slug: "uk-vat-calculator",
+    description: "Quickly add or remove UK Value Added Tax from business expenses.",
+    icon: "🇬🇧",
+    category: "utility",
+  },
+  {
+    title: "Canada GST/HST/PST Calculator",
+    slug: "canada-tax-calculator",
+    description: "Calculate sales tax based on specific Canadian provinces (Ontario, Quebec, etc.).",
+    icon: "🇨🇦",
+    category: "utility",
+  },
+  {
+    title: "Free Invoice Generator",
+    slug: "invoice-generator",
+    description: "Create, customize, and download professional PDF invoices directly in your browser.",
+    icon: "🧾",
+    category: "utility",
+  },
+  {
+    title: "Stripe Fee & Payout Calculator",
+    slug: "stripe-fee-calculator",
+    description: "See your actual payout after Stripe processing fees are deducted.",
+    icon: "🏦",
+    category: "utility",
+  },
+  {
+    title: "Percentage Calculator",
+    slug: "percentage-calculator",
+    description: "Easily calculate percentages, increases, and decreases.",
+    icon: "💯",
+    category: "utility",
+  },
   {
     title: "Margin Calculator",
     slug: "margin-calculator",
@@ -264,13 +299,13 @@ export const tools = [
   //   icon: "🗜️",
   //   category: "developer",
   // },
-  // {
-  //   title: "Base64 Encoder & Decoder",
-  //   slug: "base64-encode-decode",
-  //   description: "Easily encode text to Base64 format or decode Base64 to string.",
-  //   icon: "🔐",
-  //   category: "developer",
-  // },
+  {
+    title: "Base64 Encoder & Decoder",
+    slug: "base64-encode-decode",
+    description: "Easily encode text to Base64 format or decode Base64 to string.",
+    icon: "🔐",
+    category: "developer",
+  },
   // {
   //   title: "URL Encoder & Decoder",
   //   slug: "url-encoder-decoder",
@@ -299,13 +334,13 @@ export const tools = [
   //   icon: "📜",
   //   category: "developer",
   // },
-  // {
-  //   title: "JWT Decoder",
-  //   slug: "jwt-decoder",
-  //   description: "Decode JSON Web Tokens (JWT) to view header and payload claims securely.",
-  //   icon: "🔑",
-  //   category: "developer",
-  // },
+  {
+    title: "JWT Decoder",
+    slug: "jwt-decoder",
+    description: "Decode JSON Web Tokens (JWT) to view header and payload claims securely.",
+    icon: "🔑",
+    category: "developer",
+  },
   // {
   //   title: "UUID / GUID Generator",
   //   slug: "uuid-generator",
@@ -440,13 +475,13 @@ export const tools = [
     icon: "🔄",
     category: "data",
   },
-  // {
-  //   title: "JSON to CSV Converter",
-  //   slug: "json-to-csv",
-  //   description: "Extract JSON arrays and convert them into readable CSV formats.",
-  //   icon: "📊",
-  //   category: "data",
-  // },
+  {
+    title: "JSON to CSV Converter",
+    slug: "json-to-csv",
+    description: "Extract JSON arrays and convert them into readable CSV formats.",
+    icon: "📊",
+    category: "data",
+  },
   // {
   //   title: "XML to JSON Converter",
   //   slug: "xml-to-json",
@@ -517,13 +552,13 @@ export const tools = [
     icon: "📱",
     category: "creator",
   },
-  // {
-  //   title: "YouTube Timestamp / Chapter Generator",
-  //   slug: "youtube-timestamp-generator",
-  //   description: "Quickly create, format, and copy clean timestamp chapters for your YouTube video descriptions.",
-  //   icon: "⏱️",
-  //   category: "creator",
-  // },
+  {
+    title: "YouTube Timestamp / Chapter Generator",
+    slug: "youtube-timestamp-generator",
+    description: "Quickly create, format, and copy clean timestamp chapters for your YouTube video descriptions.",
+    icon: "⏱️",
+    category: "creator",
+  },
   {
     title: "Twitch Emote Resizer",
     slug: "twitch-emote-resizer",
@@ -556,13 +591,13 @@ export const tools = [
   //   icon: "🔁",
   //   category: "creator",
   // },
-  // {
-  //   title: "Subtitle Time Shifter",
-  //   slug: "subtitle-sync-shifter",
-  //   description: "Fix out-of-sync subtitles by adding or subtracting seconds to all timestamps in an SRT or VTT file.",
-  //   icon: "⏳",
-  //   category: "creator",
-  // },
+  {
+    title: "Subtitle Time Shifter",
+    slug: "subtitle-sync-shifter",
+    description: "Fix out-of-sync subtitles by adding or subtracting seconds to all timestamps in an SRT or VTT file.",
+    icon: "⏳",
+    category: "creator",
+  },
   // {
   //   title: "Podcast Waveform Generator",
   //   slug: "audio-waveform-image",
@@ -601,5 +636,346 @@ export const tools = [
   //   description: "Slice one large image into a 3x3 grid perfectly sized for an Instagram profile layout.",
   //   icon: "🔲",
   //   category: "creator",
+  // },
+
+  // -----------------------------------------
+  // BUSINESS & MARKETING (Highest Ad RPM)
+  // -----------------------------------------
+  
+  // {
+  //   title: "UTM Campaign Builder",
+  //   slug: "utm-builder",
+  //   description: "Easily generate Google Analytics UTM tracking links for your social media and ad campaigns.",
+  //   icon: "🔗",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "Meta Tags & Open Graph Previewer",
+  //   slug: "meta-tags-preview",
+  //   description: "Generate SEO meta tags and see exactly how your website will look when shared on Google, Twitter, and Facebook.",
+  //   icon: "👁️",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "Cron Expression Generator",
+  //   slug: "cron-generator",
+  //   description: "An interactive tool to generate and translate complex Cron schedule expressions into plain English.",
+  //   icon: "⏰",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "Regex Tester & Builder",
+  //   slug: "regex-tester",
+  //   description: "Test your Regular Expressions against custom text in real-time with visual highlighting.",
+  //   icon: "🔍",
+  //   category: "developer",
+  // },
+
+
+  // {
+  //   title: "Discord Server Icon & Banner Resizer",
+  //   slug: "discord-asset-resizer",
+  //   description: "Perfectly resize images for Discord avatars, server icons, and banners.",
+  //   icon: "🎮",
+  //   category: "creator"
+  // },
+  // {
+  //   title: "LinkedIn Profile Picture Border Maker",
+  //   slug: "linkedin-border-generator",
+  //   description: "Add professional colorful borders to your LinkedIn photo to stand out.",
+  //   icon: "💼",
+  //   category: "utility"
+  // },
+  // {
+  //   title: "CSS Glassmorphism UI Generator",
+  //   slug: "glassmorphism-generator",
+  //   description: "Create modern frosted-glass CSS effects with real-time preview.",
+  //   icon: "🔮",
+  //   category: "developer"
+  // },
+  
+
+
+  // -----------------------------------------
+  // SOCIAL & CREATOR (High Traffic)
+  // -----------------------------------------
+  // {
+  //   title: "Facebook & Meta Ad Image Tester",
+  //   slug: "facebook-ad-check",
+  //   description: "Check if your ad image complies with the 20% text rule and grid layouts.",
+  //   icon: "📊",
+  //   category: "creator",
+  // },
+  // {
+  //   title: "Podcast Show Note Template Generator",
+  //   slug: "podcast-notes-generator",
+  //   description: "Generate structured, SEO-friendly show notes and descriptions for Spotify & Apple Podcasts.",
+  //   icon: "🎙️",
+  //   category: "creator",
+  // },
+
+  // -----------------------------------------
+  // DEVELOPER & UI (High Backlink Potential)
+  // -----------------------------------------
+  // {
+  //   title: "JSON to TypeScript Interface",
+  //   slug: "json-to-typescript",
+  //   description: "Instantly convert your JSON objects into TypeScript interfaces for cleaner code.",
+  //   icon: "🟦",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "CSS Bouncing Ball Animation Gen",
+  //   slug: "css-animation-generator",
+  //   description: "Visually create complex CSS keyframe animations for bouncing or floating effects.",
+  //   icon: "🏀",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "Git Command Cheat-Sheet Generator",
+  //   slug: "git-command-generator",
+  //   description: "Search for a Git action and get the exact command line code instantly.",
+  //   icon: "🌳",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "CSS Flexbox Interactive Playground",
+  //   slug: "flexbox-playground",
+  //   description: "Visually test flex-direction, justify-content, and align-items with real-time CSS output.",
+  //   icon: "📦",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "JavaScript Diff Checker",
+  //   slug: "js-diff-checker",
+  //   description: "Compare two snippets of code to find differences, deletions, or additions.",
+  //   icon: "⚖️",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "Markdown Table Generator",
+  //   slug: "markdown-table-generator",
+  //   description: "Easily create and format Markdown tables using a simple visual grid editor.",
+  //   icon: "📋",
+  //   category: "developer",
+  // },
+
+  // -----------------------------------------
+  // TIER-1 FINANCE (High Ad Revenue)
+  // -----------------------------------------
+  
+  
+  // {
+  //   title: "Subscription Burn Tracker",
+  //   slug: "subscription-cost-calculator",
+  //   description: "Calculate how much you spend yearly across Netflix, SaaS, and other monthly subs.",
+  //   icon: "🔥",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "Inflation Adjusted Salary Calc",
+  //   slug: "inflation-salary-calculator",
+  //   description: "Compare what your salary was worth in previous years versus current 2026 inflation.",
+  //   icon: "📈",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "Hourly Rate to Yearly Salary",
+  //   slug: "hourly-to-salary",
+  //   description: "Convert your freelance hourly rate into a total yearly salary projection.",
+  //   icon: "⏲️",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "PayPal Fee Calculator (International)",
+  //   slug: "paypal-fee-calculator",
+  //   description: "Calculate exact fees for personal and business transactions across borders.",
+  //   icon: "💳",
+  //   category: "utility",
+  // },
+  
+  // {
+  //   title: "Unit Price Comparison Tool",
+  //   slug: "unit-price-comparator",
+  //   description: "Compare two products of different sizes to see which one offers the better value.",
+  //   icon: "🛒",
+  //   category: "utility",
+  // },
+
+  // -----------------------------------------
+  // IMAGE & MEDIA
+  // -----------------------------------------
+  // {
+  //   title: "Favicon & App Icon Package Gen",
+  //   slug: "favicon-generator",
+  //   description: "Generate a full set of 16x16, 32x32, and Apple Touch icons from one image.",
+  //   icon: "🌐",
+  //   category: "image",
+  // },
+  // {
+  //   title: "Image Background Blur (Privacy)",
+  //   slug: "image-blur-tool",
+  //   description: "Quickly blur sensitive parts of an image or create a bokeh effect locally.",
+  //   icon: "🌫️",
+  //   category: "image",
+  // },
+  // {
+  //   title: "Screen Aspect Ratio Calculator",
+  //   slug: "aspect-ratio-calc",
+  //   description: "Calculate 16:9, 4:3, or 21:9 dimensions for video and web design.",
+  //   icon: "🖥️",
+  //   category: "image",
+  // },
+  // {
+  //   title: "Image Mirror & Flip Tool",
+  //   slug: "image-mirror-flip",
+  //   description: "Flip images horizontally or vertically instantly in your browser.",
+  //   icon: "🪞",
+  //   category: "image",
+  // },
+  // {
+  //   title: "PDF Page to JPG Extract",
+  //   slug: "pdf-to-jpg-single",
+  //   description: "Extract a specific page from a PDF and save it as a high-quality image.",
+  //   icon: "🖼️",
+  //   category: "convert",
+  // },
+
+  // -----------------------------------------
+  // DATA & OFFICE
+  // -----------------------------------------
+  // {
+  //   title: "Excel to HTML Table Converter",
+  //   slug: "excel-to-html",
+  //   description: "Cleanly convert Excel or Google Sheet data into a formatted HTML <table>.",
+  //   icon: "📊",
+  //   category: "data",
+  // },
+  // {
+  //   title: "Bulk UUID v4 Generator",
+  //   slug: "bulk-uuid-generator",
+  //   description: "Generate up to 500 unique version 4 UUIDs at once for database testing.",
+  //   icon: "🆔",
+  //   category: "data",
+  // },
+  // {
+  //   title: "Random Name & Identity Gen",
+  //   slug: "random-name-generator",
+  //   description: "Generate realistic fake names and addresses for software testing and mockups.",
+  //   icon: "👤",
+  //   category: "data",
+  // },
+  // {
+  //   title: "List Randomizer (Shuffle)",
+  //   slug: "list-randomizer",
+  //   description: "Randomly shuffle items in a list for giveaways or task assignments.",
+  //   icon: "🎲",
+  //   category: "data",
+  // },
+
+  // -----------------------------------------
+  // TEXT & SEO
+  // -----------------------------------------
+  // {
+  //   title: "Word Frequency & Keyword Counter",
+  //   slug: "word-frequency-counter",
+  //   description: "Analyze your text to see which keywords appear most frequently for SEO.",
+  //   icon: "🔍",
+  //   category: "text",
+  // },
+  // {
+  //   title: "Estimated Reading Time Calc",
+  //   slug: "reading-time-calculator",
+  //   description: "Calculate how long it will take to read a specific text based on average speed.",
+  //   icon: "⏱️",
+  //   category: "text",
+  // },
+  // {
+  //   title: "Upside Down Text Generator",
+  //   slug: "upside-down-text",
+  //   description: "Flip your text upside down for social media bios and fun captions.",
+  //   icon: "🙃",
+  //   category: "text",
+  // },
+
+  // -----------------------------------------
+  // RAPID UTILITY
+  // -----------------------------------------
+  // {
+  //   title: "Binary to Text Converter",
+  //   slug: "binary-to-text",
+  //   description: "Translate binary code into readable English text and vice versa.",
+  //   icon: "🔢",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "Text to Binary Converter",
+  //   slug: "text-to-binary",
+  //   description: "Convert standard English text into binary code format.",
+  //   icon: "0️⃣",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "HEX to RGB / RGB to HEX",
+  //   slug: "hex-rgb-converter",
+  //   description: "Quickly switch between web-safe HEX codes and RGB color values.",
+  //   icon: "🎨",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "Morse Code Audio Generator",
+  //   slug: "morse-code-generator",
+  //   description: "Convert text into Morse code and listen to the audio signal locally.",
+  //   icon: "📻",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "Character Counter (Social Limits)",
+  //   slug: "social-character-counter",
+  //   description: "Check character counts against limits for Twitter (280), SMS, and LinkedIn.",
+  //   icon: "📊",
+  //   category: "text",
+  // },
+  // {
+  //   title: "Multiple Space & Tab Remover",
+  //   slug: "white-space-remover",
+  //   description: "Clean up messy text by removing double spaces and extra tabs.",
+  //   icon: "🧹",
+  //   category: "text",
+  // },
+  // {
+  //   title: "Credit Card Brand Validator",
+  //   slug: "card-validator",
+  //   description: "Check if a credit card number is valid using the Luhn algorithm.",
+  //   icon: "💳",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "Robots.txt Generator",
+  //   slug: "robots-txt-generator",
+  //   description: "Create a valid robots.txt file to guide search engine crawlers.",
+  //   icon: "🤖",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "Sitemap.xml Generator (Simple)",
+  //   slug: "sitemap-generator",
+  //   description: "Quickly generate a basic XML sitemap for your small website.",
+  //   icon: "🗺️",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "CSS Gradient Step Generator",
+  //   slug: "gradient-step-gen",
+  //   description: "Generate 5-10 intermediate hex codes between two colors for smooth UI design.",
+  //   icon: "🌈",
+  //   category: "developer",
+  // },
+  // {
+  //   title: "Golden Ratio Calculator",
+  //   slug: "golden-ratio-calc",
+  //   description: "Calculate perfect design proportions based on the Golden Ratio (1.618).",
+  //   icon: "🌀",
+  //   category: "utility",
   // }
 ];

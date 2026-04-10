@@ -513,7 +513,7 @@ export default function SvgToPngClient() {
               <div className="text-center bg-white/90 backdrop-blur-sm p-8 rounded-3xl border border-gray-200 shadow-xl max-w-xs">
                 <ImageIcon size={40} className="mx-auto text-primary mb-3 opacity-80" />
                 <p className="text-foreground font-bold text-lg mb-1">Preview Render</p>
-                <p className="text-gray-500 font-medium text-sm">Upload an SVG or click "Sample" to see it live.</p>
+                <p className="text-gray-500 font-medium text-sm">Upload an SVG or click &quot;Sample&quot; to see it live.</p>
               </div>
             ) : !error ? (
               <div 
