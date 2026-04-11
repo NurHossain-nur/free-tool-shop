@@ -210,6 +210,34 @@ export const tools = [
     category: "utility",
   },
   {
+    title: "PayPal Fee Calculator (International)",
+    slug: "paypal-fee-calculator",
+    description: "Calculate exact fees for personal and business transactions across borders.",
+    icon: "💳",
+    category: "utility",
+  },
+  {
+    title: "Inflation Adjusted Salary Calc",
+    slug: "inflation-salary-calculator",
+    description: "Compare what your salary was worth in previous years versus current 2026 inflation.",
+    icon: "📈",
+    category: "utility",
+  },
+  {
+    title: "Subscription Burn Tracker",
+    slug: "subscription-cost-calculator",
+    description: "Calculate how much you spend yearly across Netflix, SaaS, and other monthly subs.",
+    icon: "🔥",
+    category: "utility",
+  },
+  {
+    title: "Hourly Rate to Yearly Salary",
+    slug: "hourly-to-salary",
+    description: "Convert your freelance hourly rate into a total yearly salary projection.",
+    icon: "⏲️",
+    category: "utility",
+  },
+  {
     title: "Percentage Calculator",
     slug: "percentage-calculator",
     description: "Easily calculate percentages, increases, and decreases.",
@@ -223,13 +251,34 @@ export const tools = [
     icon: "💰",
     category: "utility",
   },
-  // {
-  //   title: "Discount Calculator",
-  //   slug: "discount-calculator",
-  //   description: "Find out the final price of an item after applying a percentage discount.",
-  //   icon: "🏷️",
-  //   category: "utility",
-  // },
+  {
+    title: "Discount Calculator",
+    slug: "discount-calculator",
+    description: "Find out the final price of an item after applying a percentage discount.",
+    icon: "🏷️",
+    category: "utility",
+  },
+  {
+    title: "Unit Price Comparison Tool",
+    slug: "unit-price-comparator",
+    description: "Compare two products of different sizes to see which one offers the better value.",
+    icon: "🛒",
+    category: "utility",
+  },
+  {
+    title: "UTM Campaign Builder",
+    slug: "utm-builder",
+    description: "Easily generate Google Analytics UTM tracking links for your social media and ad campaigns.",
+    icon: "🔗",
+    category: "utility",
+  },
+  {
+    title: "Credit Card Brand Validator",
+    slug: "card-validator",
+    description: "Check if a credit card number is valid using the Luhn algorithm.",
+    icon: "💳",
+    category: "utility",
+  },
   // {
   //   title: "Age Calculator",
   //   slug: "age-calculator",
@@ -642,13 +691,7 @@ export const tools = [
   // BUSINESS & MARKETING (Highest Ad RPM)
   // -----------------------------------------
   
-  // {
-  //   title: "UTM Campaign Builder",
-  //   slug: "utm-builder",
-  //   description: "Easily generate Google Analytics UTM tracking links for your social media and ad campaigns.",
-  //   icon: "🔗",
-  //   category: "utility",
-  // },
+  
   // {
   //   title: "Meta Tags & Open Graph Previewer",
   //   slug: "meta-tags-preview",
@@ -765,42 +808,12 @@ export const tools = [
   // -----------------------------------------
   
   
-  // {
-  //   title: "Subscription Burn Tracker",
-  //   slug: "subscription-cost-calculator",
-  //   description: "Calculate how much you spend yearly across Netflix, SaaS, and other monthly subs.",
-  //   icon: "🔥",
-  //   category: "utility",
-  // },
-  // {
-  //   title: "Inflation Adjusted Salary Calc",
-  //   slug: "inflation-salary-calculator",
-  //   description: "Compare what your salary was worth in previous years versus current 2026 inflation.",
-  //   icon: "📈",
-  //   category: "utility",
-  // },
-  // {
-  //   title: "Hourly Rate to Yearly Salary",
-  //   slug: "hourly-to-salary",
-  //   description: "Convert your freelance hourly rate into a total yearly salary projection.",
-  //   icon: "⏲️",
-  //   category: "utility",
-  // },
-  // {
-  //   title: "PayPal Fee Calculator (International)",
-  //   slug: "paypal-fee-calculator",
-  //   description: "Calculate exact fees for personal and business transactions across borders.",
-  //   icon: "💳",
-  //   category: "utility",
-  // },
   
-  // {
-  //   title: "Unit Price Comparison Tool",
-  //   slug: "unit-price-comparator",
-  //   description: "Compare two products of different sizes to see which one offers the better value.",
-  //   icon: "🛒",
-  //   category: "utility",
-  // },
+  
+  
+  
+  
+  
 
   // -----------------------------------------
   // IMAGE & MEDIA
@@ -943,13 +956,7 @@ export const tools = [
   //   icon: "🧹",
   //   category: "text",
   // },
-  // {
-  //   title: "Credit Card Brand Validator",
-  //   slug: "card-validator",
-  //   description: "Check if a credit card number is valid using the Luhn algorithm.",
-  //   icon: "💳",
-  //   category: "utility",
-  // },
+  
   // {
   //   title: "Robots.txt Generator",
   //   slug: "robots-txt-generator",
