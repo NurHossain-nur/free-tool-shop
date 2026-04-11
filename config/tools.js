@@ -279,6 +279,13 @@ export const tools = [
     icon: "💳",
     category: "utility",
   },
+  {
+    title: "LinkedIn Profile Picture Border Maker",
+    slug: "linkedin-border-generator",
+    description: "Add professional colorful borders to your LinkedIn photo to stand out.",
+    icon: "💼",
+    category: "utility"
+  },
   // {
   //   title: "Age Calculator",
   //   slug: "age-calculator",
@@ -615,6 +622,20 @@ export const tools = [
     icon: "👾",
     category: "creator",
   },
+  {
+    title: "Discord Server Icon & Banner Resizer",
+    slug: "discord-asset-resizer",
+    description: "Perfectly resize images for Discord avatars, server icons, and banners.",
+    icon: "🎮",
+    category: "creator"
+  },
+  {
+    title: "Facebook & Meta Ad Image Tester",
+    slug: "facebook-ad-check",
+    description: "Check if your ad image complies with the 20% text rule and grid layouts.",
+    icon: "📊",
+    category: "creator",
+  },
   // {
   //   title: "Storyboard Grid Maker",
   //   slug: "storyboard-maker",
@@ -715,20 +736,8 @@ export const tools = [
   // },
 
 
-  // {
-  //   title: "Discord Server Icon & Banner Resizer",
-  //   slug: "discord-asset-resizer",
-  //   description: "Perfectly resize images for Discord avatars, server icons, and banners.",
-  //   icon: "🎮",
-  //   category: "creator"
-  // },
-  // {
-  //   title: "LinkedIn Profile Picture Border Maker",
-  //   slug: "linkedin-border-generator",
-  //   description: "Add professional colorful borders to your LinkedIn photo to stand out.",
-  //   icon: "💼",
-  //   category: "utility"
-  // },
+  
+  
   // {
   //   title: "CSS Glassmorphism UI Generator",
   //   slug: "glassmorphism-generator",
@@ -742,13 +751,7 @@ export const tools = [
   // -----------------------------------------
   // SOCIAL & CREATOR (High Traffic)
   // -----------------------------------------
-  // {
-  //   title: "Facebook & Meta Ad Image Tester",
-  //   slug: "facebook-ad-check",
-  //   description: "Check if your ad image complies with the 20% text rule and grid layouts.",
-  //   icon: "📊",
-  //   category: "creator",
-  // },
+  
   // {
   //   title: "Podcast Show Note Template Generator",
   //   slug: "podcast-notes-generator",
@@ -984,5 +987,53 @@ export const tools = [
   //   description: "Calculate perfect design proportions based on the Golden Ratio (1.618).",
   //   icon: "🌀",
   //   category: "utility",
+  // },
+
+
+  // -----------------------------------------
+  // E-COMMERCE & SIDE HUSTLE (Ultra-High RPM)
+  // -----------------------------------------
+  // {
+  //   title: "Etsy Fee & Profit Calculator",
+  //   slug: "etsy-fee-calculator",
+  //   description: "Calculate your exact profit margins after Etsy listing, transaction, and payment processing fees.",
+  //   icon: "🛍️",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "eBay Profit Margin Calculator",
+  //   slug: "ebay-fee-calculator",
+  //   description: "Instantly calculate eBay final value fees and shipping costs to find your true profit.",
+  //   icon: "🏷️",
+  //   category: "utility",
+  // },
+  // {
+  //   title: "Roommate Bill Splitter",
+  //   slug: "roommate-bill-splitter",
+  //   description: "Easily divide rent, utilities, and shared groceries among roommates with equal or custom splits.",
+  //   icon: "🏠",
+  //   category: "utility",
+  // },
+
+  // -----------------------------------------
+  // REMOTE WORKERS & DIGITAL NOMADS
+  // -----------------------------------------
+  // {
+  //   title: "Schengen Visa 90/180 Day Calculator",
+  //   slug: "schengen-visa-calculator",
+  //   description: "Calculate your remaining travel days in Europe to ensure you don't overstay the 90/180 rule.",
+  //   icon: "✈️",
+  //   category: "utility",
+  // },
+
+  // -----------------------------------------
+  // PRINTABLES & PLANNERS (Pinterest Traffic)
+  // -----------------------------------------
+  // {
+  //   title: "Habit Tracker Generator (Printable)",
+  //   slug: "habit-tracker-generator",
+  //   description: "Design and download a custom 30-day or 365-day habit tracking grid as a printable PDF.",
+  //   icon: "📝",
+  //   category: "creator",
   // }
 ];
