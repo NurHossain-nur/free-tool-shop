@@ -397,6 +397,13 @@ export const tools = [
     icon: "🔑",
     category: "developer",
   },
+  {
+    title: "Meta Tags & Open Graph Previewer",
+    slug: "meta-tags-preview",
+    description: "Generate SEO meta tags and see exactly how your website will look when shared on Google, Twitter, and Facebook.",
+    icon: "👁️",
+    category: "developer",
+  },
   // {
   //   title: "UUID / GUID Generator",
   //   slug: "uuid-generator",
@@ -675,6 +682,13 @@ export const tools = [
   //   icon: "🎧",
   //   category: "creator",
   // },
+  {
+    title: "Podcast Show Note Template Generator",
+    slug: "podcast-notes-generator",
+    description: "Generate structured, SEO-friendly show notes and descriptions for Spotify & Apple Podcasts.",
+    icon: "🎙️",
+    category: "creator",
+  },
 
   // -----------------------------------------
   // NICHE IMAGE FORMATS (Low Competition)
@@ -713,13 +727,7 @@ export const tools = [
   // -----------------------------------------
   
   
-  // {
-  //   title: "Meta Tags & Open Graph Previewer",
-  //   slug: "meta-tags-preview",
-  //   description: "Generate SEO meta tags and see exactly how your website will look when shared on Google, Twitter, and Facebook.",
-  //   icon: "👁️",
-  //   category: "developer",
-  // },
+  
   // {
   //   title: "Cron Expression Generator",
   //   slug: "cron-generator",
@@ -752,13 +760,7 @@ export const tools = [
   // SOCIAL & CREATOR (High Traffic)
   // -----------------------------------------
   
-  // {
-  //   title: "Podcast Show Note Template Generator",
-  //   slug: "podcast-notes-generator",
-  //   description: "Generate structured, SEO-friendly show notes and descriptions for Spotify & Apple Podcasts.",
-  //   icon: "🎙️",
-  //   category: "creator",
-  // },
+  
 
   // -----------------------------------------
   // DEVELOPER & UI (High Backlink Potential)
@@ -821,27 +823,27 @@ export const tools = [
   // -----------------------------------------
   // IMAGE & MEDIA
   // -----------------------------------------
-  // {
-  //   title: "Favicon & App Icon Package Gen",
-  //   slug: "favicon-generator",
-  //   description: "Generate a full set of 16x16, 32x32, and Apple Touch icons from one image.",
-  //   icon: "🌐",
-  //   category: "image",
-  // },
-  // {
-  //   title: "Image Background Blur (Privacy)",
-  //   slug: "image-blur-tool",
-  //   description: "Quickly blur sensitive parts of an image or create a bokeh effect locally.",
-  //   icon: "🌫️",
-  //   category: "image",
-  // },
-  // {
-  //   title: "Screen Aspect Ratio Calculator",
-  //   slug: "aspect-ratio-calc",
-  //   description: "Calculate 16:9, 4:3, or 21:9 dimensions for video and web design.",
-  //   icon: "🖥️",
-  //   category: "image",
-  // },
+  {
+    title: "Favicon & App Icon Package Gen",
+    slug: "favicon-generator",
+    description: "Generate a full set of 16x16, 32x32, and Apple Touch icons from one image.",
+    icon: "🌐",
+    category: "image",
+  },
+  {
+    title: "Image Background Blur (Privacy)",
+    slug: "image-blur-tool",
+    description: "Quickly blur sensitive parts of an image or create a bokeh effect locally.",
+    icon: "🌫️",
+    category: "image",
+  },
+  {
+    title: "Screen Aspect Ratio Calculator",
+    slug: "aspect-ratio-calc",
+    description: "Calculate 16:9, 4:3, or 21:9 dimensions for video and web design.",
+    icon: "🖥️",
+    category: "image",
+  },
   // {
   //   title: "Image Mirror & Flip Tool",
   //   slug: "image-mirror-flip",
